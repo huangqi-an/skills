@@ -26,8 +26,8 @@ npm run add
 非交互模式（适合脚本 / CI）：
 
 ```bash
-npm run add -- react-component-review           # 装到全部平台的项目级目录
-npm run add -- react-component-review --user     # 装到用户级目录
+npm run add -- <技能名>            # 装到全部平台的项目级目录
+npm run add -- <技能名> --user      # 装到用户级目录
 ```
 
 如果确实需要全量分发，仍可用 `npm run sync`。
@@ -81,7 +81,7 @@ npm run validate
 
 ## 当前技能
 
-- `react-component-review`：审查 React + TypeScript 组件的可访问性、类型安全与 Hooks 性能问题。
+- `frontend-ai-workflow`：编排前端需求从澄清到发布的 AI 工作流，提供七阶段流水线、退出门禁与按风险裁剪的路由。
 
 ## 许可
 
