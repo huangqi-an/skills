@@ -1,0 +1,13 @@
+{
+  "name": "frontend-agent-skills",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "跨 Claude Code、Codex、DeepSeek Harness 复用的前端 Agent Skills 仓库",
+  "scripts": {
+    "add": "node scripts/add.mjs",
+    "sync": "node scripts/sync.mjs",
+    "validate": "node scripts/validate.mjs"
+  },
+  "license": "MIT"
+}

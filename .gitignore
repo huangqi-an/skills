@@ -1,0 +1,4 @@
+# 平台安装产物，由 npm run add / sync 生成，不入库
+.agents/skills/
+.claude/skills/
+.dsh/skills/
