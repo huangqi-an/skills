@@ -32,6 +32,17 @@ npm run add -- <技能名> --user      # 装到用户级目录
 
 如果确实需要全量分发，仍可用 `npm run sync`。
 
+## 全局技能与项目配置
+
+技能（无论全局还是项目级安装）只提供通用指令和 `assets/` 里的种子模板；项目自己的配置始终生成在**项目内**的 `docs/` 下：
+
+| 技能 | 项目配置 | 种子模板 |
+| --- | --- | --- |
+| ui-consistency | `docs/design-system.md` | `skills/ui-consistency/assets/design-system.md.template` |
+| frontend-testing | `docs/testing-guide.md` | `skills/frontend-testing/assets/testing-guide.md.template` |
+
+触发技能时，AI 会检查项目配置是否存在；缺失就用种子模板在项目内生成并引导填写。改项目规范只改项目内文件；要改技能本身，改仓库源后重新 `npm run add --user` 分发，不要直接编辑全局安装目录。
+
 ## 新增技能
 
 1. 在 `skills/` 下新建 kebab-case 目录，目录名必须与 frontmatter 的 `name` 一致。

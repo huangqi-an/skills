@@ -11,6 +11,15 @@ metadata:
 
 测试的目的不是让覆盖率变绿，而是**用可执行的方式证明用户行为正确**。本技能把「生成测试」和「判定测试可信」分开，避免 AI 自测自判绿。
 
+## 前置条件
+
+技能依赖项目内的 `docs/testing-guide.md`。每次开始工作前先检查它是否存在：
+
+- **存在**：读取它，使用其中的框架、命令与约定。
+- **缺失**：读取本技能目录下的 `assets/testing-guide.md.template`，在**当前项目**的 `docs/` 下创建 `testing-guide.md`，逐项填入实际值；能从 `package.json` scripts 推断的先填，推断不出的向用户询问。填好后再开始测试。
+
+这份配置属于项目，不属于技能。不要把它写回技能目录或用户 home 目录；全局技能只保留通用指令与种子模板。
+
 ## 何时使用
 
 - 用户要求为改动补测试
@@ -79,8 +88,9 @@ metadata:
 
 ## 参考
 
+- `assets/testing-guide.md.template`：项目配置种子文件
 - `references/index.md`：导航
 - `references/test-strategy.md`：风险分级与层级选择
 - `references/assertion-guide.md`：断言编写原则与反例
 - `references/review-and-evidence.md`：独立审查清单与证据要求
-- `references/project-template.md`：项目适配模板 `docs/testing-guide.md`
+- `references/project-template.md`：项目配置的生成流程

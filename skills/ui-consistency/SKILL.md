@@ -11,6 +11,15 @@ metadata:
 
 UI 一致性的前提不是「写得好看」，而是**严格遵守项目已有的设计真源**。本技能负责找到真源、约束实现、检查偏差。
 
+## 前置条件
+
+技能依赖项目内的 `docs/design-system.md`。每次开始工作前先检查它是否存在：
+
+- **存在**：读取它，按其中的路径定位设计真源。
+- **缺失**：读取本技能目录下的 `assets/design-system.md.template`，在**当前项目**的 `docs/` 下创建 `design-system.md`，逐项填入项目实际值；推断不出的字段保留占位并向用户询问。填好后再开始实现 UI。
+
+这份配置属于项目，不属于技能。不要把它写回技能目录或用户 home 目录；全局技能只保留通用指令与种子模板。
+
 ## 何时使用
 
 - 新增或修改页面、组件、样式
@@ -83,6 +92,7 @@ UI 一致性的前提不是「写得好看」，而是**严格遵守项目已有
 
 ## 参考
 
+- `assets/design-system.md.template`：项目配置种子文件
 - `references/index.md`：导航
 - `references/token-sources.md`：不同技术栈下如何定位设计令牌
 - `references/visual-checklist.md`：完整视觉检查清单
