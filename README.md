@@ -83,6 +83,7 @@ npm run validate
 
 - `frontend-ai-workflow`：编排前端需求从澄清到发布的 AI 工作流，提供七阶段流水线、退出门禁与按风险裁剪的路由。
 - `ui-consistency`：定位项目设计令牌与组件库，约束 UI 实现复用现有样式，并逐项检查视觉偏差。
+- `frontend-testing`：制定测试策略、编写行为断言，并独立审查结果，避免 AI 自测自判绿。
 
 ## 许可
 
